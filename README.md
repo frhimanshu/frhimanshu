@@ -1,83 +1,68 @@
-<!-- HIMANSHU / PROFILE --><div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d0d0d&height=180&section=header&text=HIMANSHU&fontSize=65&fontColor=ffffff&fontAlignY=45&desc=DEVELOPER%20%2F%20FOUNDER%20%2F%20BUILDER&descSize=13&descAlignY=72&descColor=999999" width="100%" /><br/>Dream in code. Build my own road.
 
-"PORTFOLIO" (https://himanshu-xi.vercel.app/)   /   "INSTAGRAM" (https://instagram.com/ofcyour.himanshu)   /   "GITHUB" (https://github.com/frhimanshu)
+<div align="center">
 
-</div><br/>01 / ABOUT
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:252525&text=HIMANSHU&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=DEVELOPER%20%2F%20FOUNDER%20%2F%20BUILDER&descAlignY=68&descSize=13&stroke=FFFFFF&strokeWidth=0.5" width="100%" />
 
-NAME       Himanshu
-ROLE       Developer & Founder
-FOCUS      Backend / Infrastructure / Web
-BASED      Somewhere between ideas and execution.
+<br/>
 
-I build things from ideas to reality.
+### DREAM IN CODE. BUILD MY OWN ROAD.
 
-Interested in software engineering, backend systems, infrastructure and creating products that solve real problems.
+[Portfolio](https://himanshu-xi.vercel.app/) &nbsp; • &nbsp; [Instagram](https://instagram.com/ofcyour.himanshu) &nbsp; • &nbsp; [GitHub](https://github.com/frhimanshu)
 
-<br/>02 / SELECTED WORK
+</div>
 
-<table>
-<tr>
-<td width="50%" valign="top">01. MISHI
+---
 
-Discord Music Application
+### ABOUT ME
 
-Building music experiences and powerful Discord bot features.
+I'm Himanshu, a developer and founder who enjoys building software, experimenting with ideas and creating useful digital products.
 
-</td>
-<td width="50%" valign="top">02. DESKHOST
+- Building products and backend systems
+- Exploring infrastructure and automation
+- Developing Discord applications
+- Always learning something new
 
-Hosting Infrastructure
+### SELECTED PROJECTS
 
-Working on hosting services, server infrastructure and management.
+| PROJECT | DESCRIPTION |
+|:---|:---|
+| **Mishi** | Discord music application |
+| **DeskHost** | Hosting and infrastructure |
+| **Himanshu Player** | Custom music player |
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">03. HIMANSHU PLAYER
+### TECH STACK
 
-Android Application
+<p align="left">
+<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" />
+</p>
 
-Exploring custom music player development.
+### GITHUB STATISTICS
 
-</td>
-<td width="50%" valign="top">04. MORE TO COME
+<div align="center">
 
-Experiments & Projects
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=frhimanshu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" />
 
-Always exploring new ideas and building something new.
+<br/>
 
-</td>
-</tr>
-</table><br/>03 / TECHNOLOGIES
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frhimanshu&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA" />
 
-<div align="center">"JavaScript" (https://img.shields.io/badge/JAVASCRIPT-111111?style=for-the-badge&logo=javascript&logoColor=white)
-"Node.js" (https://img.shields.io/badge/NODE.JS-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
-"Python" (https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=white)
+</div>
 
-"React" (https://img.shields.io/badge/REACT-111111?style=for-the-badge&logo=react&logoColor=white)
-"Docker" (https://img.shields.io/badge/DOCKER-111111?style=for-the-badge&logo=docker&logoColor=white)
-"Linux" (https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=white)
+### CONTRIBUTION ACTIVITY
 
-</div><br/>04 / GITHUB ANALYTICS
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=frhimanshu&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" />
 
-<div align="center"><img width="100%" src="https://github-readme-stats.vercel.app/api?username=frhimanshu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=999999&icon_color=FFFFFF&ring_color=FFFFFF" /><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frhimanshu&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=999999" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=frhimanshu&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=AAAAAA&area=true&hide_border=true" /></div><br/>---
+---
 
-<div align="center">BUILD. BREAK. LEARN. REPEAT.
+<div align="center">
+
+**BUILD · LEARN · REPEAT**
 
 <sub>Designed with intent. Built with curiosity.</sub>
 
 </div>
-<!--
-**frhimanshu/frhimanshu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
