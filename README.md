@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Himanshu — Dream in code, build my own road" />
+<img src="./file_0000000043f082118afa409fbd5633fa.png" width="100%" alt="Himanshu — Dream in code, build my own road" />
 
 <br/>
 
