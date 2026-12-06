@@ -1,13 +1,11 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:252525&text=HIMANSHU&fontColor=FFFFFF&fontSize=65&fontAlignY=45&desc=DEVELOPER%20%2F%20FOUNDER%20%2F%20BUILDER&descAlignY=68&descSize=13&stroke=FFFFFF&strokeWidth=0.5" width="100%" />
+<img src="./assets/banner.png" width="100%" alt="Himanshu — Dream in code, build my own road" />
 
 <br/>
 
-### DREAM IN CODE. BUILD MY OWN ROAD.
-
-[Portfolio](https://himanshu-xi.vercel.app/) &nbsp; • &nbsp; [Instagram](https://instagram.com/ofcyour.himanshu) &nbsp; • &nbsp; [GitHub](https://github.com/frhimanshu)
+[PORTFOLIO](https://himanshu-xi.vercel.app/) &nbsp; · &nbsp; [INSTAGRAM](https://instagram.com/ofcyour.himanshu) &nbsp; · &nbsp; [GITHUB](https://github.com/frhimanshu)
 
 </div>
 
@@ -15,24 +13,62 @@
 
 ### ABOUT ME
 
-I'm Himanshu, a developer and founder who enjoys building software, experimenting with ideas and creating useful digital products.
+Hey, I'm **Himanshu**.
 
-- Building products and backend systems
-- Exploring infrastructure and automation
-- Developing Discord applications
-- Always learning something new
+I enjoy building things, experimenting with technology and turning ideas into real products.
 
-### SELECTED PROJECTS
+I'm also the **Founder of DeskHost**, a hosting venture focused on hosting solutions and infrastructure for developers and communities. I'm working on making server management and deployment more accessible.
 
-| PROJECT | DESCRIPTION |
-|:---|:---|
-| **Mishi** | Discord music application |
-| **DeskHost** | Hosting and infrastructure |
-| **Himanshu Player** | Custom music player |
+Currently exploring backend development, automation, infrastructure and web technologies.
 
-### TECH STACK
+### WHAT I'M BUILDING
 
-<p align="left">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**MISHI**
+
+Discord music application.
+
+Building a smooth music experience with powerful bot features.
+
+</td>
+<td width="50%" valign="top">
+
+**ORBIE**
+
+Discord quest bot.
+
+Building interactive quest experiences and community features.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**DESKHOST**
+
+Hosting infrastructure.
+
+Building hosting services and server management solutions.
+
+</td>
+<td width="50%" valign="top">
+
+**SIDE PROJECTS**
+
+Experiments and ideas.
+
+Exploring new technologies and building useful tools.
+
+</td>
+</tr>
+</table>
+
+### TECHNOLOGIES
+
+<p>
 <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white" />
@@ -41,28 +77,30 @@ I'm Himanshu, a developer and founder who enjoys building software, experimentin
 <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
-### GITHUB STATISTICS
+### GITHUB / ACTIVITY
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=frhimanshu&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF" />
-
-<br/>
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=frhimanshu&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=AAAAAA" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub statistics and contribution activity" />
 
 </div>
-
-### CONTRIBUTION ACTIVITY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=frhimanshu&bg_color=0D1117&color=FFFFFF&line=FFFFFF&point=FFFFFF&area=true&hide_border=true" />
 
 ---
 
 <div align="center">
 
-**BUILD · LEARN · REPEAT**
+### WORK WITH ME
 
-<sub>Designed with intent. Built with curiosity.</sub>
+Have an interesting idea or want to collaborate?
+
+Let's create something worth building.
+
+<a href="https://discord.gg/T2vxr4S53E">
+<img src="https://img.shields.io/badge/LET'S%20CONNECT-FFFFFF?style=for-the-badge&logo=discord&logoColor=000000" />
+</a>
+
+<br/><br/>
+
+<sub>Thanks for visiting my corner of GitHub.</sub>
 
 </div>
