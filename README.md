@@ -77,6 +77,7 @@ Exploring new technologies and building useful tools.
 <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
+
 ### GITHUB / ACTIVITY
 
 <div align="center">
@@ -84,6 +85,7 @@ Exploring new technologies and building useful tools.
 <img src="./github-metrics.svg" width="100%" alt="GitHub statistics and contribution activity" />
 
 </div>
+
 
 ---
 
